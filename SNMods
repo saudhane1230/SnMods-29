@@ -3,12 +3,12 @@
     "appName": "CapCut",
     "packageName": "com.lemon.lvoverseas",
     "versionCode": 19600200,
-    "updateUrl": "https://t.me/officialSNMods",
+    "updateUrl": "https://t.me/fotball_kora/20151",
     "title": "Update Required v21.8.0 😁 New",
     "description": "∆We have released a new update for Capcut with new tools, so please Download it now 🌺
 ∆if the new version isn't installed on your phone, uninstall the version you are using and install the latest version from our channel now.",
-    "isForce": false,
-    "isExpired": false,
+    "isForce": true,
+    "isExpired": true,
     "expiryDate": "2029-09-01",
     "closeButtonText": "Cancel",
     "updateButtonText": "Get Update now"
